@@ -6,7 +6,7 @@ Randomness is used to simulate various phenomena around us. Whether its diffusio
 
 In turtle Blocks, we have a special block called “random”. Let’s see how this works. Here is a simple code to make
 
-![set color value = 0](./img/1.png)  
+![set color value = 0](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/1.png)  
 Fig 1: Spokes color with "set color" value = 0 
 
 ![color wheel](./img/2.png)  
