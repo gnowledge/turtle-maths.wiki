@@ -1,6 +1,6 @@
 # Randomness
 
-Randomness is used to simulate various phenomena around us. Whether its diffusion of heat in air, or the prices of stock exchange, it's found all around us. It also has application in cryptography. Entropy and chos is very much linked to randomness.
+Randomness is used to simulate various phenomena around us. Whether its diffusion of heat in air, or the prices of stock exchange, it's found all around us. It also has application in cryptography. Entropy and chaos is very much linked to randomness.
 
 ## Random Block turtle Blocks
 
