@@ -60,6 +60,7 @@ How can you draw a square using "set xy" and the "random block" ?
 Here is the video discussing the same,
 
 <iframe src="https://wetube.metastudio.org/CC/player/00:00:14#embed?matchRatio=true" width="640" height="480" frameborder="0" allowfullscreen></iframe>
+[Video](https://wetube.metastudio.org/CC/player/00:00:14#embed?matchRatio=true)
 
 ![solid square](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/5.png)  
 Fig 5: Solid Square
@@ -69,7 +70,7 @@ Fig 5: Solid Square
 > Tinker around with the parameters to generate rectangles of different size.
 >
 > 2. Can you use "set xy" and "random" block to draw the outlined square as in Fig 6? Share the code with the community. What challenges you faced?
-> ![outline square](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/7.png)  
+> ![outline square](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/7.png)
 > Fig 6: outlined square
 > 3. Circle with random number 
 
