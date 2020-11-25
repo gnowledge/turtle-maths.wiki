@@ -13,7 +13,7 @@ Fig 1: Spokes color with "set color" value = 0
 Fig 2: The pop-up color wheel shows the numerical value corresponding to different colors which can be given as an input to "set color" block
 
 ![random function](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/3.png)  
-Fig 3: Replacing the fixed numerical value with a random variable which generates any value in the range of 0-90 after each iteration of the for loop creating a multi-color-spoke.
+Fig 3: Replacing the fixed numerical value with a random variable which generates any value in the range of 0-90 after each iteration of the for loop creating a multi-colour-spoke.
 
 In the above example, we replace the fixed value given as input to set color block with a random variable. The random function generates a new value in every iteration of repeat loop and change the pen color of turtle to different values.
 
@@ -37,14 +37,14 @@ spokes generated using seeded pseudorandom generator using Middle-square method-
 ![using random function](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/10.png)
 using random function
 
-The color wheel in the top rows are generated using the “random function”. The color wheel at the bottom is generated using a function defined by the user implementing the middle-square method algorithm to generate patterns. Seeded-PSRN are really useful for testing applications where you need to keep track of the sequence of random numbers which are generated. This method allows us to generate the same sequence everytime the code is executed. In other words, it's predictable and reproducible. The above is the implementation of a primitive algorithm known as “middle-square method”. These days, computer languages use something more sophisticated known as Wiley algorithm Languages like C, the random function is implemented using such algorithms.
+The color wheel in the top rows are generated using the “random function”. The colour wheel at the bottom is generated using a function defined by the user implementing the middle-square method algorithm to generate patterns. Seeded-PSRN are really useful for testing applications where you need to keep track of the sequence of random numbers which are generated. This method allows us to generate the same sequence every time the code is executed. In other words, it's predictable and reproducible. The above is the implementation of a primitive algorithm known as “middle-square method”. These days, computer languages use something more sophisticated known as Wiley algorithm Languages like C, the random function is implemented using such algorithms.
 There are two types of random number generators, 
 - true random number generators 
 - - pseudo-random generators
 
 The true random generator, the system relies on some external physical phenomena which is practically impossible to predict. The time of key stokes presses, the radioactive decay, atmospheric or thermal noise, are some of the phenomenas which are utilised to generate true random numbers.
 
-The pseudo random numbers is not exactly random number but they offeres a lot of benefits, They are predictable and reproducible. Very simply put, there is some seed value which goes into an algorithm and the output serves as the input to generate the next terms. There are ways system generate sequences which are hard to predict and has sufficient randomness for lot of applications. However, in application such as cryptography, for security purpose, PRNG are generally not use. There however is a category of CPRNG which are difficult to hack which using to generate keys etc.
+The pseudo random numbers is not exactly random number but they offers a lot of benefits, They are predictable and reproducible. Very simply put, there is some seed value which goes into an algorithm and the output serves as the input to generate the next terms. There are ways system generate sequences which are hard to predict and has sufficient randomness for lot of applications. However, in application such as cryptography, for security purpose, PRNG are generally not use. There however is a category of CPRNG which are difficult to hack which using to generate keys etc.
 
 The Not so Random color wheel Middle-Square methods
 Can you try to implement the same and share the code.
@@ -64,13 +64,13 @@ Here is the video discussing the same,
 ![solid square](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/5.png)  
 Fig 5: Solid Square
 
->1. Which parameters will you change to get a rectangle?
->![solid rectangle](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/6.png)  
->Tinker around with the parameters to generate rectangles of different size.
+> 1. Which parameters will you change to get a rectangle?
+> ![solid rectangle](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/6.png)  
+> Tinker around with the parameters to generate rectangles of different size.
 >
-> 2. Can you use "set xy" and "random" block to draw the outlined square as in Fig 6? Share the code with the community. What challenges you faced  ?
->![outline square](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/7.png)  
->Fig 6: outlined square
+> 2. Can you use "set xy" and "random" block to draw the outlined square as in Fig 6? Share the code with the community. What challenges you faced?
+> ![outline square](https://github.com/gnowledge/turtle-maths/blob/main/randomness/img/7.png)  
+> Fig 6: outlined square
 > 3. Circle with random number 
 
 ---
